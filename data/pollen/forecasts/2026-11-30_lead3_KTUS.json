@@ -1,0 +1,10 @@
+{
+  "issued_date": "2026-11-30",
+  "forecast_date": "2026-12-03",
+  "lead_days": 3,
+  "location": "KTUS",
+  "tree": 1,
+  "grass": 0,
+  "weed": 1,
+  "overall": 1
+}
