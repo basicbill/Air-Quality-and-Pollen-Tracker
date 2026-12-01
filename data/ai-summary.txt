@@ -1,21 +1,21 @@
-Last updated: 2026-11-30
-Air Quality Accuracy: 27% (1452 forecasts)
-Pollen Accuracy: 100% (15444 forecasts)
-Best air quality: Chicago, IL (AQI 19)
-Worst air quality: Los Angeles, CA (AQI 62)
+Last updated: 2026-12-01
+Air Quality Accuracy: 27% (1454 forecasts)
+Pollen Accuracy: 100% (15488 forecasts)
+Best air quality: Boston, MA (AQI 22)
+Worst air quality: Phoenix, AZ (AQI 55)
 
-Tucson, AZ: AQI 37 (Good), Overall Pollen Medium - Tree Low, Grass Low, Weed Medium
-Phoenix, AZ: AQI 31 (Good), Overall Pollen Medium - Tree Low, Grass Low, Weed Medium
+Tucson, AZ: AQI 38 (Good), Overall Pollen Medium - Tree Low, Grass Low, Weed Medium
+Phoenix, AZ: AQI 55 (Moderate), Overall Pollen Medium - Tree Low, Grass Low, Weed Medium
 
 All locations:
-Bismarck, ND: AQI 29 (Good), Pollen Low
-Boston, MA: AQI 51 (Moderate), Pollen Low
-Denver, CO: AQI 59 (Moderate), Pollen Low
-Dallas/Fort Worth, TX: AQI 36 (Good), Pollen Low
-Los Angeles, CA: AQI 62 (Moderate), Pollen Low
-Miami, FL: AQI 28 (Good), Pollen Low
-Omaha, NE: AQI 22 (Good), Pollen Low
-Chicago, IL: AQI 19 (Good), Pollen Low
-Portland, OR: AQI 19 (Good), Pollen Low
-Phoenix, AZ: AQI 31 (Good), Pollen Medium
-Tucson, AZ: AQI 37 (Good), Pollen Medium
+Bismarck, ND: AQI 42 (Good), Pollen Low
+Boston, MA: AQI 22 (Good), Pollen Low
+Denver, CO: AQI 37 (Good), Pollen Low
+Dallas/Fort Worth, TX: AQI 38 (Good), Pollen Low
+Los Angeles, CA: AQI 33 (Good), Pollen Low
+Miami, FL: AQI 23 (Good), Pollen Low
+Omaha, NE: AQI 32 (Good), Pollen Low
+Chicago, IL: AQI 51 (Moderate), Pollen Low
+Portland, OR: AQI 28 (Good), Pollen Low
+Phoenix, AZ: AQI 55 (Moderate), Pollen Medium
+Tucson, AZ: AQI 38 (Good), Pollen Medium
